@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261230-015202-BC2D-MinimumAreasOfPermutationPolygons",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8b016b4d0ff3a757f0f2405cf8b94ca9b4db15eb59a7b852fdaff7d3ef773673",
+      "source": {
+        "revision": "d8e4db0b98e8ad7c0d8539e56e455cabec9cd31c",
+        "path": "README.md",
+        "sha256": "d5c0a427908b8bdde270290751bef0362dfafdab6a52ecd2a3f866f0c9b1e081",
+        "authors": [
+          "Hugo Pfoertner"
+        ],
+        "locator": "OEIS A288247, revision fifteen, lines two and three and the illustrations and example linked on lines seven and eight",
+        "prior_credit": "The OEIS entry credits the Polygonal Areas discussion by Michael Collier, Dmitry Kamenetsky, Herbert Kociemba and Tom Sirgedas, the illustrations by Hugo Pfoertner and the nine-sided visualization by Markus Sigg. Kent234535 verified the general range starting at sixteen on Left to Solve."
+      },
+      "reading": {
+        "en": {
+          "statement": "Choose a cyclic list of $n$ lattice points. Both coordinate lists must independently permute $1,\\ldots,n$. Connect consecutive points, including the last to the first, to make a simple polygon. Require all distinct edges to be nonparallel. For $n=3,\\ldots,23$ respectively, the reported minima of twice the area are $$3,2,3,8,9,7,9,8,11,12,12,13,14,14,15,16,17,18,19,20,21.$$ Each of the nineteen diagram placements in Pfoertner’s June 9 catalogue is admissible and attains the listed value for its order. The third and fourth placements are the same pentagon. The nine-sided polygon linked by Sigg is admissible and has twice-area $9$.",
+          "title": "Minimum areas of permutation polygons through twenty-three vertices",
+          "value": "A finite correctness claim covering attainment and minimality together with the validity of the original displayed examples."
+        },
+        "zh": {
+          "statement": "将 $n$ 个格点按环形顺序排列，横坐标和纵坐标各自是 $1,\\ldots,n$ 的排列。依次连接相邻顶点并连回起点，所得多边形必须简单，且任意两条不同的边不平行。 按 $n=3,\\ldots,23$ 的顺序，所报告的面积两倍最小值是 $$3,2,3,8,9,7,9,8,11,12,12,13,14,14,15,16,17,18,19,20,21.$$ Pfoertner 六月九日图册中的十九个图形均满足条件，并且达到相应阶数的表列值。第三和第四个位置展示的是同一个五边形。Sigg 链接中的九边形满足条件，面积的两倍为 $9$。",
+          "title": "顶点数不超过二十三的排列多边形最小面积",
+          "value": "同时明确核验表列值的可达性和最优性，以及原文展示实例的几何合法性。"
+        }
+      }
+    }
+  }
 }
