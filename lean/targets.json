@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8b016b4d0ff3a757f0f2405cf8b94ca9b4db15eb59a7b852fdaff7d3ef773673",
-      "source": {
-        "revision": "d8e4db0b98e8ad7c0d8539e56e455cabec9cd31c",
-        "path": "README.md",
-        "sha256": "d5c0a427908b8bdde270290751bef0362dfafdab6a52ecd2a3f866f0c9b1e081",
-        "authors": [
-          "Hugo Pfoertner"
-        ],
-        "locator": "OEIS A288247, revision fifteen, lines two and three and the illustrations and example linked on lines seven and eight",
-        "prior_credit": "The OEIS entry credits the Polygonal Areas discussion by Michael Collier, Dmitry Kamenetsky, Herbert Kociemba and Tom Sirgedas, the illustrations by Hugo Pfoertner and the nine-sided visualization by Markus Sigg. Kent234535 verified the general range starting at sixteen on Left to Solve."
-      },
       "reading": {
         "en": {
           "statement": "Choose a cyclic list of $n$ lattice points. Both coordinate lists must independently permute $1,\\ldots,n$. Connect consecutive points, including the last to the first, to make a simple polygon. Require all distinct edges to be nonparallel. For $n=3,\\ldots,23$ respectively, the reported minima of twice the area are $$3,2,3,8,9,7,9,8,11,12,12,13,14,14,15,16,17,18,19,20,21.$$ Each of the nineteen diagram placements in Pfoertner’s June 9 catalogue is admissible and attains the listed value for its order. The third and fourth placements are the same pentagon. The nine-sided polygon linked by Sigg is admissible and has twice-area $9$.",
@@ -35,7 +23,43 @@
           "title": "顶点数不超过二十三的排列多边形最小面积",
           "value": "同时明确核验表列值的可达性和最优性，以及原文展示实例的几何合法性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first and last orders in the minimum table are three and twenty-three. Adjacent sides may meet at the common vertex only. Nonadjacent segments cannot meet even at their endpoints. Antiparallel edges have determinant zero and are excluded.",
+        "correspondence": {
+          "conclusion": "For each tabulated order the target requires both attaining the reported number and bounding every admissible polygon below by it. It separately requires each depicted witness to be valid.",
+          "correspondence": "The first conjunct encodes the indexed finite minima; the remaining conjuncts check the nineteen diagram placements, their duplicate, and the explicit nine-point list.",
+          "definitions": "Coordinate bounds and coordinate injectivity give the two required permutations. Edges include the closing segment, and the absolute shoelace sum is the doubled area of a simple polygon.",
+          "hypotheses": "Determinant nonzero for distinct edges prohibits all parallel slopes. The nonadjacent closed-segment predicate excludes shared points including endpoints.",
+          "reviewer": "site-review-uo6j0ympdPiDHvkT-cs9Nh5rqllUhlYW1Tc-P-rOZms",
+          "scope": "Only the reported finite table and identified drawings are included. The general conjecture from order sixteen onward has been given its own external disposition.",
+          "source_statement": "The numerical record concerns the least doubled geometric area among admissible permutation polygons. The illustration and visualization references provide finite witness instances."
+        },
+        "dependencies": "The standalone definition uses finite indices, integer arithmetic and lists. For nonparallel directions the two line intersection parameters are ratios of integer determinants. Closed-segment intersection means both ratios belong to the unit interval.",
+        "domains": "The table ranges over every integer order three through twenty-three. The diagram clause ranges over the nineteen fixed transcribed cycles. The separate linked example is one fixed nine-vertex list.",
+        "evidence": {
+          "audit_sha256": "9995a1c90dd229f4030fc5c15625b2af4ddef0de81f67aee229992264f7d4d4e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "da392a0a51a318b82acd45b201a3a612d59a8591f3cf0dd65bc0c4641c6a79e1"
+        },
+        "nonvacuity": "Each tabulated minimum includes an admissible attaining witness. The nine-vertex example was independently replayed, and all nineteen transcribed drawings pass the exact inequalities.",
+        "preparer": "site-publication-d8e4db0b98e8ad7c0d8539e56e455cabec9cd31c",
+        "reviewer": "site-review-uo6j0ympdPiDHvkT-cs9Nh5rqllUhlYW1Tc-P-rOZms",
+        "source_sha256": "d5c0a427908b8bdde270290751bef0362dfafdab6a52ecd2a3f866f0c9b1e081",
+        "target_digest": "8b016b4d0ff3a757f0f2405cf8b94ca9b4db15eb59a7b852fdaff7d3ef773673"
+      },
+      "source": {
+        "authors": [
+          "Hugo Pfoertner"
+        ],
+        "locator": "OEIS A288247, revision fifteen, lines two and three and the illustrations and example linked on lines seven and eight",
+        "path": "README.md",
+        "prior_credit": "The OEIS entry credits the Polygonal Areas discussion by Michael Collier, Dmitry Kamenetsky, Herbert Kociemba and Tom Sirgedas, the illustrations by Hugo Pfoertner and the nine-sided visualization by Markus Sigg. Kent234535 verified the general range starting at sixteen on Left to Solve.",
+        "revision": "d8e4db0b98e8ad7c0d8539e56e455cabec9cd31c",
+        "sha256": "d5c0a427908b8bdde270290751bef0362dfafdab6a52ecd2a3f866f0c9b1e081"
+      },
+      "state": "ready",
+      "target_digest": "8b016b4d0ff3a757f0f2405cf8b94ca9b4db15eb59a7b852fdaff7d3ef773673"
     }
   }
 }
