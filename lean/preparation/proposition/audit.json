@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first entry is the triangle at order three. The final entry is twenty-one for order twenty-three, covered by the external formula.",
+      "clause": "minimum-table",
+      "conclusion": "All twenty-one entries are asserted to be exact least doubled areas, including the cases outside the cited theorem.",
+      "definitions": "Minimum means an admissible polygon attaining the row value and a lower bound on every admissible polygon at the same order.",
+      "dependencies": "The minimum uses the absolute cyclic integer shoelace sum and the table's finite index offset beginning at three.",
+      "hypotheses": "Each polygon tested for a row must satisfy both independent coordinate permutations, simplicity and pairwise nonparallel edges.",
+      "nonvacuity": "The order-three polygon from the PDF realizes area three in doubled units, and the independent finite search exhausts all order-three orientations.",
+      "quantifiers": "A finite index ranges over all twenty-one rows and leads first to an existence statement then to a universal comparison.",
+      "scope_and_credit": "This is the source assertion on lines two and three and the directly checked smaller rows. The credited general proof covers orders from sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The final vertex is joined to the first, so the wraparound edge enters both the direction and segment tests.",
+      "clause": "admissibility",
+      "conclusion": "Nonadjacent edges do not meet at any point. Adjacent edges already share their specified vertex and nonparallelism excludes a further intersection.",
+      "definitions": "A modular cyclic successor defines every edge, and the signed determinants express the two closed segment parameter conditions.",
+      "dependencies": "The underlying segment calculation compares both signed determinant numerators with the denominator and includes the interval endpoints.",
+      "hypotheses": "Coordinates lie between one and the order and each coordinate projection is injective, hence surjective onto that range.",
+      "nonvacuity": "The triangle with vertices one-one, two-three and three-two passes the exact integer orientation test and the coordinate restrictions.",
+      "quantifiers": "Every vertex index is checked, and every distinct pair of edge indices enters the nonparallel test.",
+      "scope_and_credit": "The rule comes from the original OEIS definition. The determinant test expresses the same nonintersection used in the pinned theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The triangle starts the PDF catalogue, the final two placements have eleven vertices, and both copies on page two are retained.",
+      "clause": "drawings",
+      "conclusion": "Each cycle attains the corresponding listed doubled area. The equality of the third and fourth placements is explicit.",
+      "definitions": "For each list the order is its length and the dependent indexing uses exactly its coordinate entries.",
+      "dependencies": "The source rendering fixes the coordinates and edge order, while the integer shoelace sum measures the polygon area.",
+      "hypotheses": "Each listed order is between three and eleven and each transcribed cycle is subject to the same admissibility predicate.",
+      "nonvacuity": "The four-vertex drawing has doubled area two and passes the independent exact segment check.",
+      "quantifiers": "The universal condition ranges over lists belonging to the catalogue of nineteen transcribed placements.",
+      "scope_and_credit": "The figures are credited to Hugo Pfoertner and were located in his June ninth two thousand seventeen catalogue.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The closing segment goes from five-eight to one-one. Interchanging the two coordinates gives the cycle observed in the drawing.",
+      "clause": "linked-nine",
+      "conclusion": "This particular sequence is admissible and its absolute shoelace sum is exactly nine.",
+      "definitions": "The digit pairs in the visualization link are read in their original cyclic order, using straight segments.",
+      "dependencies": "The area check uses the integer determinant sum; coordinate interchange reverses its sign and preserves its absolute value.",
+      "hypotheses": "The two coordinate lists must use all nine positions and the edges must pass both direction and simplicity tests.",
+      "nonvacuity": "The given cycle itself witnesses the assertion, and the independent orientation test found no inadmissible pair.",
+      "quantifiers": "This clause concerns the single specified cycle, with exactly nine vertices and with its final edge included.",
+      "scope_and_credit": "The nine-point list comes from the Sigg link cited on line eight. The counterpart is on page seven of Pfoertner's catalogue.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "da392a0a51a318b82acd45b201a3a612d59a8591f3cf0dd65bc0c4641c6a79e1",
+  "repository": "lean4human/L4H-20261230-015202-BC2D-MinimumAreasOfPermutationPolygons",
+  "reviewer_operation": "site-review-uo6j0ympdPiDHvkT-cs9Nh5rqllUhlYW1Tc-P-rOZms",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the exact printed values, the whole polygon definition, all nineteen illustrated placements in page order and the specifically linked nine-vertex cycle. The Lean clauses preserve existence and the universal lower bound, and retain all listed geometric restrictions. The recorded external proof only supplies optimality for orders from sixteen.",
+  "source_digest": "d5c0a427908b8bdde270290751bef0362dfafdab6a52ecd2a3f866f0c9b1e081",
+  "target_id": "proposition"
+}
